@@ -37,3 +37,6 @@ Description: Passwords4Free is a free, privacy-first website to generate strong 
 
 ## Contact
 Email: hello@passwords-4-free.com
+
+## Feeds
+RSS: https://passwords-4-free.com/feed.xml
