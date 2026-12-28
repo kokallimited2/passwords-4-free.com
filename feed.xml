@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Passwords4Free</title>
+    <link>https://passwords-4-free.com/</link>
+    <description>Create strong, truly random passwords and check how secure yours are. 100% free, runs in your browser, nothing is ever sent or stored. Plus guides on staying safe online.</description>
+    <language>en-gb</language>
+    <atom:link href="https://passwords-4-free.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Mon, 28 Dec 2026 01:08:27 +0000</lastBuildDate>
+    <item>
+      <title>Password Tips &amp; Online Safety Blog</title>
+      <link>https://passwords-4-free.com/blog/index</link>
+      <guid isPermaLink="true">https://passwords-4-free.com/blog/index</guid>
+      <pubDate>Wed, 30 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Friendly, plain-English guides on passwords and online safety from ZAHA Lab: bust myths, learn how hackers work and build logins you can actually remember.</description>
+    </item>
+    <item>
+      <title>Password Tips &amp; Online Safety Blog</title>
+      <link>https://passwords-4-free.com/blog/</link>
+      <guid isPermaLink="true">https://passwords-4-free.com/blog/</guid>
+      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
+      <description>Friendly, plain-English guides on passwords and online safety from ZAHA Lab: bust myths, learn how hackers work and build logins you can actually remember.</description>
+    </item>
+    <item>
+      <title>Password Tips &amp; Online Safety Blog</title>
+      <link>https://passwords-4-free.com/blog/</link>
+      <guid isPermaLink="true">https://passwords-4-free.com/blog/</guid>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <description>Friendly, plain-English guides on passwords and online safety from ZAHA Lab: bust myths, learn how hackers work and build logins you can actually remember.</description>
+    </item>
+  </channel>
+</rss>
